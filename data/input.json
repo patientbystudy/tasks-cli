@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Подготовить отчёт по ЛР 10",
+    "priority": 5,
+    "status": "open",
+    "days_to_deadline": 1
+  },
+  {
+    "title": "Настроить GitHub Actions",
+    "priority": 3,
+    "status": "open",
+    "days_to_deadline": 4
+  },
+  {
+    "title": "Установить Arch Linux в dual-boot",
+    "priority": 2,
+    "status": "done",
+    "days_to_deadline": 10
+  },
+  {
+    "title": "Сдать долги по программированию",
+    "priority": 4,
+    "status": "open",
+    "days_to_deadline": 2
+  },
+  {
+    "title": "Повторить основы ООП и замыкания",
+    "priority": 3,
+    "status": "in_progress",
+    "days_to_deadline": 3
+  },
+  {
+    "title": "Написать документацию в README",
+    "priority": 1,
+    "status": "done",
+    "days_to_deadline": 0
+  }
+]
