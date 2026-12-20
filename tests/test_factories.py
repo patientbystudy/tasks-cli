@@ -1,8 +1,12 @@
 """Дымовые тесты для фабрик-замыканий."""
 
+from pathlib import Path
+import sys
 import unittest
 
-from taskscli.factories import (
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from taskscli.factories import (  # noqa: E402
     create_deadline_filter,
     create_pipeline,
     create_priority_filter,

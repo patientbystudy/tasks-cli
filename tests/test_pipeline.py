@@ -1,9 +1,16 @@
 """Дымовые тесты для конвейера TaskPipeline."""
 
+from pathlib import Path
+import sys
 import unittest
 
-from taskscli.factories import create_deadline_filter, create_priority_filter
-from taskscli.pipeline import TaskPipeline
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from taskscli.factories import (  # noqa: E402
+    create_deadline_filter,
+    create_priority_filter,
+)
+from taskscli.pipeline import TaskPipeline  # noqa: E402
 
 
 class TestTaskPipeline(unittest.TestCase):

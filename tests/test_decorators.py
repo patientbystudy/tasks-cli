@@ -1,8 +1,12 @@
 """Дымовые тесты для декораторов."""
 
+from pathlib import Path
+import sys
 import unittest
 
-from taskscli.decorators import count_calls, log_calls, retry
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from taskscli.decorators import count_calls, log_calls, retry  # noqa: E402
 
 
 class TestDecorators(unittest.TestCase):

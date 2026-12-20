@@ -1,9 +1,16 @@
 """Дымовые тесты для класса-анализатора TaskBoard."""
 
+from pathlib import Path
+import sys
 import unittest
 
-from taskscli.analyzers import TaskBoard
-from taskscli.factories import create_priority_filter, create_status_filter
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from taskscli.analyzers import TaskBoard  # noqa: E402
+from taskscli.factories import (  # noqa: E402
+    create_priority_filter,
+    create_status_filter,
+)
 
 
 class TestTaskBoard(unittest.TestCase):
