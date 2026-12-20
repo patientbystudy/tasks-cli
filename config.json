@@ -1,0 +1,9 @@
+{
+  "mode": "process",
+  "min_priority": 3,
+  "status": "open",
+  "days_left": 5,
+  "format": "json",
+  "output": "data/output.json",
+  "verbose": true
+}

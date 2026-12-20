@@ -158,3 +158,21 @@ PYTHONPATH=src python3 -c "from taskscli.factories import create_priority_filter
 
 - **Автор:** Игнат Вихарев
 - **Группа:** ИТ-5
+
+---
+
+## Бонусные возможности
+
+1. **Установка как CLI-команды (`pyproject.toml`):**
+   ```bash
+   pip install -e .
+   tasks-cli -i data/input.json --mode stats
+   ```
+2. **Экспорт в формат CSV (`--format csv`):**
+   ```bash
+   python3 main.py -i data/input.json -o data/output.csv --format csv --status open
+   ```
+3. **Конфигурационный файл (`--config config.json`):**
+   ```bash
+   python3 main.py -i data/input.json --config config.json
+   ```
