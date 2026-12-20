@@ -13,8 +13,8 @@ class TestDecorators(unittest.TestCase):
     """Проверка корректности работы декораторов."""
 
     def test_count_and_log_calls(self) -> None:
-        @log_calls
         @count_calls
+        @log_calls
         def sample(items: list[int]) -> list[int]:
             return [x * 2 for x in items]
 
