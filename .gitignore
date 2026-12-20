@@ -8,3 +8,4 @@ venv/
 *.egg-info/
 data/output.json
 data/app.log
+data/output.csv
