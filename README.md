@@ -3,7 +3,7 @@
 Консольная утилита (CLI) для фильтрации, конвейерной обработки и статистического анализа списка задач.  
 Проект построен на базе модульного пакета `taskscli` с поддержкой логирования в файл и безопасной обработкой ошибок ввода-вывода.
 
-- **Репозиторий:** https://github.com
+- **Репозиторий:** https://github.com/patientbystudy/tasks-cli
 
 ---
 
@@ -61,7 +61,7 @@ tasks-cli/
 - Клонирование и переход в каталог проекта:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/patientbystudy/tasks-cli
 cd tasks-cli
 ```
 
