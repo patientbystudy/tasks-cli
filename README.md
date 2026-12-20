@@ -1,5 +1,7 @@
 # tasks-cli
 
+[![Tests](https://github.com/patientbystudy/tasks-cli/actions/workflows/tests.yml/badge.svg)](https://github.com/patientbystudy/tasks-cli/actions/workflows/tests.yml)
+
 Консольная утилита (CLI) для фильтрации, конвейерной обработки и статистического анализа списка задач.  
 Проект построен на базе модульного пакета `taskscli` с поддержкой логирования в файл и безопасной обработкой ошибок ввода-вывода.
 
