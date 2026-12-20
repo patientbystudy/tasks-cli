@@ -154,5 +154,5 @@ PYTHONPATH=src python3 -c "from taskscli.factories import create_priority_filter
 
 ## Автор
 
-- **Автор:** игнат
+- **Автор:** Игнат Вихарев
 - **Группа:** ИТ-5
